@@ -1,0 +1,8 @@
+﻿Images/
+data/
+dataset/
+*.tflite
+*.keras
+.venv/
+__pycache__/
+.ipynb_checkpoints/
